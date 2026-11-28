@@ -35,11 +35,10 @@ export function GET() {
     path_template: "/demo/{slug}",
     keyword_hints: [
       "hair salon",
-      "salon",
       "beauty salon",
       "hair stylist",
       "braiding",
-      "color",
+      "braids",
     ],
     count: demos.length,
     demos,
