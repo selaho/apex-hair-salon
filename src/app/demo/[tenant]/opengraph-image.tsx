@@ -126,7 +126,7 @@ export default async function TenantOpenGraphImage({ params }: Props) {
           }}
         >
           <div style={{ display: "flex" }}>
-            Bookable co-brand · powered by COTGI
+            Official website · keep your booking app
           </div>
           <div style={{ display: "flex", color: accent }}>cotgi.com</div>
         </div>

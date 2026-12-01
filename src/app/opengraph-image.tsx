@@ -68,7 +68,7 @@ export default function OpenGraphImage() {
                 fontFamily: "sans-serif",
               }}
             >
-              Check. Fix. Grow.
+              Keep your booking app
             </div>
           </div>
         </div>
