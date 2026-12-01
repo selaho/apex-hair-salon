@@ -25,9 +25,10 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   keywords: [
     "COTGI",
-    "hair salon website",
+    "official hair salon website",
+    "Google Maps homepage",
     "East Point GA",
-    "online booking",
+    "Booksy Square theCut",
     "local outreach",
     "white label",
   ],
@@ -63,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_NAME,
     description:
-      "Co-branded turnkey hair salon demos for COTGI local outreach.",
+      "Official salon demos for Google and Maps — keep Booksy, Square, or theCut.",
     images: ["/twitter-image"],
   },
   robots: {

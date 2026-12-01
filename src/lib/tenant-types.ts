@@ -108,6 +108,16 @@ export type TenantFeatures = {
   rentals: boolean;
 };
 
+export type BookingProviderId = "booksy" | "square" | "thecut";
+
+export type BookingProviderLink = {
+  id: BookingProviderId;
+  label: string;
+  shortLabel: string;
+  /** Demo placeholder — production wires the shop's real booker URL. */
+  href: string;
+};
+
 export type TenantBrand = {
   id: string;
   shop: ShopInfo;
@@ -124,6 +134,9 @@ export type TenantBrand = {
   timeSlots: string[];
   rentalTiers: RentalTier[];
   openChairs: OpenChair[];
+  /** Aggregator: keep the shop's existing bookers (Booksy / Square / theCut). */
+  bookingProviders?: BookingProviderLink[];
+  primaryBookingProvider?: BookingProviderId;
   meta: {
     title: string;
     description: string;

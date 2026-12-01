@@ -6,4 +6,4 @@ export const SITE_URL =
 export const SITE_NAME = "COTGI Hair Salon Demos";
 
 export const SITE_DESCRIPTION =
-  "Co-branded turnkey hair salon platforms for COTGI local outreach — demo multiple East Point / Atlanta salons from one template.";
+  "Official salon websites for Google and Maps — keep Booksy, Square, or theCut. COTGI builds it, keeps it live, and you never log in.";

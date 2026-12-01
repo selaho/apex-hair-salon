@@ -2,9 +2,11 @@
 
 import { Instagram } from "lucide-react";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookingPoweredByLine } from "@/lib/booking-providers";
 
 export function Footer() {
-  const { shop, partner, footerNote } = useTenant();
+  const tenant = useTenant();
+  const { shop, partner, footerNote } = tenant;
 
   return (
     <footer className="border-t border-white/10 bg-[#0a0a0a] pb-28 pt-12 lg:pb-12">
@@ -12,6 +14,9 @@ export function Footer() {
         <div>
           <p className="font-display text-3xl text-offwhite">{shop.name}</p>
           <p className="mt-2 max-w-sm text-sm text-offwhite/50">{footerNote}</p>
+          <p className="mt-3 max-w-sm text-xs text-offwhite/40">
+            {bookingPoweredByLine(tenant)}
+          </p>
           <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-offwhite/60">
             <a
               href={

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Star, Users, DoorOpen, Sparkles } from "lucide-react";
 import { useBooking } from "@/components/booking/booking-context";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 
 const BADGE_ICONS: Record<string, ReactNode> = {
   "Walk-ins Welcome": <DoorOpen className="size-4" />,
@@ -18,8 +19,10 @@ const BADGE_ICONS: Record<string, ReactNode> = {
 };
 
 export function Hero() {
-  const { shop, features } = useTenant();
+  const tenant = useTenant();
+  const { shop, features } = tenant;
   const { openBooking } = useBooking();
+  const primaryCta = bookViaLabel(tenant);
 
   return (
     <section
@@ -53,7 +56,7 @@ export function Hero() {
               onClick={() => openBooking()}
               className="rounded-full bg-brass px-6 py-3 font-medium text-charcoal transition hover:bg-amber"
             >
-              Book an Appointment
+              {primaryCta}
             </button>
             <a
               href="#services"
@@ -70,6 +73,9 @@ export function Hero() {
               </a>
             ) : null}
           </div>
+          <p className="mt-3 text-xs text-offwhite/50">
+            Seamlessly integrates with your existing booking software.
+          </p>
 
           <div className="mt-10 flex flex-wrap gap-3">
             {shop.badges.map((label) => (

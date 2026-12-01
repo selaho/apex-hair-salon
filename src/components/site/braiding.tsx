@@ -4,10 +4,13 @@ import { Clock, Sparkles } from "lucide-react";
 import type { Service } from "@/lib/data";
 import { useBooking } from "@/components/booking/booking-context";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 
 export function Braiding() {
-  const { services, braidingHighlights } = useTenant();
+  const tenant = useTenant();
+  const { services, braidingHighlights } = tenant;
   const { openBooking } = useBooking();
+  const bookLabel = bookViaLabel(tenant);
   const braids = services.filter((s) => s.category === "Braiding & Protective");
 
   return (
@@ -61,6 +64,7 @@ export function Braiding() {
               service={service}
               delay={i * 70}
               onBook={() => openBooking({ service })}
+              bookLabel={bookLabel}
             />
           ))}
         </div>
@@ -71,7 +75,7 @@ export function Braiding() {
             onClick={() => openBooking({ service: braids[0] })}
             className="rounded-full bg-brass px-5 py-3 text-sm font-medium text-charcoal transition hover:bg-amber"
           >
-            Book Braiding
+            {bookLabel}
           </button>
           <a
             href="#services"
@@ -89,10 +93,12 @@ function BraidCard({
   service,
   delay,
   onBook,
+  bookLabel,
 }: {
   service: Service;
   delay: number;
   onBook: () => void;
+  bookLabel: string;
 }) {
   return (
     <article
@@ -117,7 +123,7 @@ function BraidCard({
         onClick={onBook}
         className="mt-5 w-full rounded-full border border-brass/40 py-2.5 text-sm font-medium text-brass transition group-hover:bg-brass group-hover:text-charcoal"
       >
-        Book Service
+        {bookLabel}
       </button>
     </article>
   );

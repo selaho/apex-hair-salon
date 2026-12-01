@@ -5,10 +5,13 @@ import { Clock } from "lucide-react";
 import type { ServiceCategory } from "@/lib/data";
 import { useBooking } from "@/components/booking/booking-context";
 import { useTenant } from "@/components/tenant/tenant-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 import { cn } from "@/lib/utils";
 
 export function Services() {
-  const { services, serviceCategories } = useTenant();
+  const tenant = useTenant();
+  const { services, serviceCategories } = tenant;
+  const bookLabel = bookViaLabel(tenant);
   const { openBooking } = useBooking();
   const [category, setCategory] = useState<ServiceCategory>(
     serviceCategories[0] ?? "Cuts & Styling"
@@ -26,8 +29,8 @@ export function Services() {
             Pricing that respects your time
           </h2>
           <p className="mt-3 text-offwhite/60">
-            Choose a service to pre-fill the booking flow — stack multiple if
-            you want the full treatment.
+            Pick a service, then book in Square / Booksy / theCut — the tools
+            this salon already uses.
           </p>
         </div>
 
@@ -78,7 +81,7 @@ export function Services() {
                 onClick={() => openBooking({ service })}
                 className="mt-5 w-full rounded-full border border-brass/40 py-2.5 text-sm font-medium text-brass transition group-hover:bg-brass group-hover:text-charcoal"
               >
-                Book Service
+                {bookLabel}
               </button>
             </article>
           ))}
