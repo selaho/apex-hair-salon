@@ -29,9 +29,9 @@ export function SiteShell() {
           <Services />
           {features.braiding ? <Braiding /> : null}
           <Team />
-          {features.rentals ? <Rentals /> : null}
           <Gallery />
           <Reviews />
+          {features.rentals ? <Rentals /> : null}
           <Contact />
         </main>
         <Footer />

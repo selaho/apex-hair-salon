@@ -36,14 +36,15 @@ export function Rentals() {
         <div className="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-[0.3em] text-brass">
-              B2B · Salon owners & stylists
+              Phase 2 · after the shop site is live
             </p>
             <h2 className="mt-2 font-display text-4xl text-offwhite sm:text-5xl">
               Rent a Station / Join Our Team
             </h2>
             <p className="mt-3 text-offwhite/60">
-              Atlanta-area booth rates for independent stylists — keep client
-              bookings on the same platform while you rent a station.
+              Station rentals are an add-on for multi-chair salons — not the first
+              pitch. Keep Booksy / Square / theCut as the booker; this block is
+              sample capacity marketing.
             </p>
             <p className="mt-2 text-xs text-offwhite/40">
               Sample rental benchmarks for the COTGI demo — not a live lease.

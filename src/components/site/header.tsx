@@ -22,11 +22,11 @@ export function Header() {
         ? [{ href: "#braiding", label: "Braiding" }]
         : []),
       { href: "#team", label: "Team" },
-      ...(features.rentals
-        ? [{ href: "#rent-a-chair", label: "Rent a Station" }]
-        : []),
       { href: "#gallery", label: "Gallery" },
       { href: "#reviews", label: "Reviews" },
+      ...(features.rentals
+        ? [{ href: "#rent-a-chair", label: "Station rentals (Phase 2)" }]
+        : []),
       { href: "#contact", label: "Contact" },
     ];
   }, [features.braiding, features.rentals]);
@@ -69,14 +69,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          {features.rentals ? (
-            <a
-              href="#rent-a-chair"
-              className="text-sm text-offwhite/55 transition hover:text-brass"
-            >
-              For Stylists
-            </a>
-          ) : null}
           <button
             type="button"
             onClick={() => openBooking()}
@@ -109,15 +101,6 @@ export function Header() {
                 {link.label}
               </a>
             ))}
-            {features.rentals ? (
-              <a
-                href="#rent-a-chair"
-                onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-2 py-2 text-sm text-offwhite/55 hover:bg-white/5 hover:text-brass"
-              >
-                For Stylists · Rent a Station
-              </a>
-            ) : null}
             <button
               type="button"
               onClick={() => {
