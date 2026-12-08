@@ -45,7 +45,7 @@ export const apexTenant: TenantBrand = {
   features: { braiding: true, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "Reference salon prototype for COTGI — turnkey booking and local presence ready to brand for any hair salon lead.",
@@ -142,7 +142,7 @@ export const apexTenant: TenantBrand = {
       copy: "Book color, cuts, and protective styles in the same digital chair.",
     },
     {
-      title: "Co-branded with COTGI",
+      title: "Site managed by COTGI",
       copy: "Turnkey salon booking experience ready for East Point outreach.",
     },
   ],

@@ -22,7 +22,7 @@ export const buckheadHairTenant: TenantBrand = {
     instagram: "@buckheadhaircompany",
     locationLabel: "Buckhead Village · 30305",
     heroImage: "/tenants/buckhead-hair/hero.jpg",
-    heroEyebrow: "Maple Dr · Co-branded with COTGI",
+    heroEyebrow: "Maple Dr",
     badges: ["Color Specialists", "René Furterer", "Appointments"],
   },
   theme: {
@@ -40,7 +40,7 @@ export const buckheadHairTenant: TenantBrand = {
   },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "The Buckhead Hair Company × COTGI — turnkey booking, local presence, and health-check care for Buckhead Village.",
@@ -380,8 +380,8 @@ export const buckheadHairTenant: TenantBrand = {
   meta: {
     title: "The Buckhead Hair Company | Atlanta, GA",
     description:
-      "Co-branded COTGI demo for The Buckhead Hair Company — cuts, color, and boutique care on Maple Dr NE, Buckhead 30305.",
+      "COTGI demo for The Buckhead Hair Company — cuts, color, and boutique care on Maple Dr NE, Buckhead 30305.",
   },
   footerNote:
-    "Co-branded pitch demo for The Buckhead Hair Company × COTGI. Sample booking — not the salon’s live production system until connected. Text/call (404) 667-5378 for the live shop.",
+    "Pitch demo for The Buckhead Hair Company × COTGI. Sample booking — not the salon’s live production system until connected. Text/call (404) 667-5378 for the live shop.",
 };

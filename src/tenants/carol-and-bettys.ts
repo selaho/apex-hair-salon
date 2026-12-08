@@ -22,7 +22,7 @@ export const carolAndBettysTenant: TenantBrand = {
     instagram: "@carolandbettys",
     locationLabel: "Grant Park · 30312",
     heroImage: "/tenants/carol-and-bettys/hero.jpg",
-    heroEyebrow: "Memorial Dr · Co-branded with COTGI",
+    heroEyebrow: "Memorial Dr",
     badges: ["Color Specialists", "Davines Salon", "Appointments"],
   },
   theme: {
@@ -40,7 +40,7 @@ export const carolAndBettysTenant: TenantBrand = {
   },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "Carol and Betty's Salon × COTGI — turnkey booking, local presence, and health-check care for Grant Park.",
@@ -388,8 +388,8 @@ export const carolAndBettysTenant: TenantBrand = {
   meta: {
     title: "Carol and Betty's Salon | Grant Park, Atlanta",
     description:
-      "Co-branded COTGI demo for Carol and Betty's — cuts, color, and Davines care on Memorial Dr SE, Atlanta 30312.",
+      "COTGI demo for Carol and Betty's — cuts, color, and Davines care on Memorial Dr SE, Atlanta 30312.",
   },
   footerNote:
-    "Co-branded pitch demo for Carol and Betty's Salon × COTGI. Sample booking — not the salon’s live production system until connected.",
+    "Pitch demo for Carol and Betty's Salon × COTGI. Sample booking — not the salon’s live production system until connected.",
 };
