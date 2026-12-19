@@ -57,12 +57,7 @@ export default async function DemoShopPage({ params }: Props) {
 
   return (
     <TenantProvider tenant={tenant}>
-      <div className="border-b border-white/10 bg-black/40 px-4 py-2.5 text-center text-xs leading-relaxed text-offwhite/60">
-        <span className="text-offwhite/80">
-          Your shop&apos;s homepage on Google. Keep Booksy / theCut / Square. We
-          build it, we keep it live, you never log in.
-        </span>
-        <span className="mx-2 text-offwhite/30">·</span>
+      <div className="border-b border-white/10 bg-black/40 px-4 py-2 text-center text-xs leading-relaxed text-offwhite/60">
         <a href="/" className="text-brass hover:underline">
           All shops
         </a>
